@@ -1,0 +1,144 @@
+{
+ "cells": [
+  {
+   "kind": 2,
+   "value": "1+1",
+   "languageId": "wolfram",
+   "outputs": [
+    {
+     "items": [
+      {
+       "data": "2",
+       "mime": "text/html"
+      }
+     ],
+     "id": "f52a04aa-f3f2-4f87-b38b-9987f59be093"
+    }
+   ],
+   "metadata": {},
+   "executionSummary": {
+    "timing": {
+     "startTime": 1768426486614,
+     "endTime": 1768426495194
+    },
+    "executionOrder": 1,
+    "success": true
+   }
+  },
+  {
+   "kind": 2,
+   "value": "<< xAct`xTensor`",
+   "languageId": "wolfram",
+   "outputs": [
+    {
+     "items": [
+      {
+       "data": "<pre>------------------------------------------------------------\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "9f43f020-165c-40cf-976d-fcd2669362e0"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>Package xAct`xPerm`  version 1.2.4, {2025, 12, 29}\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "d54f6608-0422-4d3a-81fe-148535d7e0e0"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>CopyRight (C) 2003-2026, Jose M. Martin-Garcia, under the General Public\\\n \n>   License.\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "17c77d5c-e07f-499b-944a-9016cd4a2e9b"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>Connecting to external mac executable...\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "03a5d1b4-6164-461d-b243-2e52d6283139"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>Connection established.\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "b16eabf7-adab-43ef-af0a-bd5f3ca0894d"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>------------------------------------------------------------\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "a517547d-c4be-48c3-949e-625aee5d9e2c"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>Package xAct`xTensor` version 1.3.0, {2025, 12, 29}\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "46c6009f-2f5e-42dd-a2a3-159638d5cfc5"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>CopyRight (C) 2002-2026, Jose M. Martin-Garcia, under the General Public\\\n \n>   License.\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "15d74bbc-4f05-46d5-bf73-8aa2324daaaf"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>------------------------------------------------------------\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "f2e281c5-ff8a-477f-a8c6-25b332459bb9"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>These packages come with ABSOLUTELY NO WARRANTY; for details type\\\n \n>   Disclaimer[]. This is free software, and you are welcome to redistribute\\\n \n>   it under certain conditions. See the General Public License for details.\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "ef3a91d9-3f18-4558-8df6-43addf00818f"
+    },
+    {
+     "items": [
+      {
+       "data": "<pre>------------------------------------------------------------\n</pre>",
+       "mime": "x-application/wolfram-language-html"
+      }
+     ],
+     "id": "5d72ee77-72b8-49d5-9cd8-02037cd62e7c"
+    }
+   ],
+   "metadata": {},
+   "executionSummary": {
+    "timing": {
+     "startTime": 1768426516158,
+     "endTime": 1768426517124
+    },
+    "executionOrder": 2,
+    "success": true
+   }
+  }
+ ]
+}
